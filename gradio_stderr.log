@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/162 [00:00<?, ?it/s]Loading weights:  70%|######9   | 113/162 [00:00<00:00, 1107.34it/s]Loading weights: 100%|##########| 162/162 [00:00<00:00, 1170.15it/s]
+[transformers] [1mVideoMAEForVideoClassification LOAD REPORT[0m from: Nikeytas/videomae-crime-detector-production-v1
+Key                                                            | Status     | 
+---------------------------------------------------------------+------------+-
+videomae.encoder.layer.{0...11}.attention.attention.v_bias     | UNEXPECTED | 
+videomae.encoder.layer.{0...11}.attention.attention.q_bias     | UNEXPECTED | 
+videomae.encoder.layer.{0...11}.attention.attention.key.bias   | MISSING    | 
+videomae.encoder.layer.{0...11}.attention.attention.value.bias | MISSING    | 
+videomae.encoder.layer.{0...11}.attention.attention.query.bias | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
